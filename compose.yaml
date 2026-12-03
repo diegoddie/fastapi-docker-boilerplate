@@ -81,7 +81,7 @@ services:
       interval: 2s
       retries: 10
       start_period: 20s
-    image: postgres:18-bookworm
+    image: postgres:19-bookworm
     volumes:
       - pg_data:/var/lib/postgresql
 
